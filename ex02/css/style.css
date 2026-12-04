@@ -1,0 +1,29 @@
+.khung {
+            background: linear-gradient(#c9a227, #a8861b);
+            overflow: auto;
+            padding: 20px;
+            width: 90%;
+            margin: auto;
+            max-width: 800px;
+            color: #ffffff;
+        }
+
+        h1 {
+            text-align: center;
+            text-shadow: 2px 2px 3px #666666;
+            font-weight: bold;
+        }
+
+        .anh {
+            float: right;
+            border: 2px solid #ffffff; /*viền khung (solid) dày 2px màu trắng*/
+            width: 200px; /*chiều rộng*/
+            height: 300px; /*chiều cao*/
+            margin: 0 30px; /*khoảng cách trái phải 30px*/
+        }
+
+        .noidung {
+            font-size: 16px;
+            margin-left: 30px;
+            text-align: justify;
+        }
