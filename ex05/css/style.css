@@ -1,0 +1,57 @@
+ .khung {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            color: #C2185B;
+            text-align: center;
+        }
+
+        .bocuc {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 20px;
+        }
+
+        .anh {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .anh img {
+            width: 100%;
+            height: auto;
+        }
+
+        .banquyen {
+            color: #0000EE;
+            list-style: square;
+            text-align: center;
+            margin-top: 30px;
+            font-size: 20px;
+        }
+
+        h2 {
+            background-color: #FFC0CB;
+            display: inline-block;
+            padding: 3px 10px;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            border-radius: 3px;
+        }
+
+        .cot2 {
+            font-size: 20px;
+        }
+
+        .ds1 {
+            list-style-type: square;
+        }
+
+        .ds2 {
+            list-style-type: circle;
+        }
