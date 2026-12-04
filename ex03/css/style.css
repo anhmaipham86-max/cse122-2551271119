@@ -1,0 +1,58 @@
+.khung_ngoai {
+            background: linear-gradient(#7ec8e3, #0a5c8a);
+            padding: 20px;
+            width: 90%;
+            margin: auto;
+            max-width: 800px;
+        }
+
+        .khung_trong {
+            background-color: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin: auto;
+            overflow: auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #0b3d5c;
+            font-weight: bold;
+            font-size: 25px;
+        }
+
+        .gioithieu {
+            background-color: #0b3d5c;
+            color: #FFFFFF;
+            border-radius: 5px;
+            font-style: italic; /* in nghiêng */
+            padding: 6px;
+            text-align: left;
+        }
+
+        .noidung {
+            text-align: justify; /* căn đều hai bên */
+        }
+
+        .noidung p::first-letter {
+            font-size: 40px;
+            color: #0b3d5c;
+            font-weight: bold;
+            float: left;
+            margin: 0 5px;
+        }
+
+        .anh {
+            float: right;
+            width: 30%;
+            margin-left: 15px;
+            max-width: 250px;
+            margin-bottom: 20px;
+            margin-top: 20px;
+        }
+
+        .anh img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        
