@@ -1,0 +1,52 @@
+.khung {
+            max-width: 700px;
+            margin: 0 auto;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1565C0;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .chu_to {
+            font-size: 40px;
+        }
+
+        .anh {
+            display: block;
+            width: 100%;
+            border-radius: 12px;
+            margin: 0 auto 10px auto;
+        }
+
+        .doan1, .doan2 {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .doan1::first-letter,
+        .doan2::first-letter {
+            font-size: 45px;
+            color: #C62828;
+            float: left;
+            line-height: 1;
+            padding-right: 6px;
+            font-weight: bold;
+        }
+
+        .tieudephu {
+            background-color: #1565C0;
+            color: #FFFFFF;
+            text-align: right;
+            padding: 10px 15px;
+            font-size: 21px;
+            margin: 20px 0;
+        }
+
+        p {
+            font-size: 16px;
+        }
