@@ -1,0 +1,51 @@
+/* Bài CSS - Trang thơ "Bốn mùa" trong khung nền vàng nhạt */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 30px 20px;
+  background: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.khung {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 28px 32px 36px;
+  background: #fbfbe3;
+  border: 1px solid #b9b9b0;
+}
+
+.khung h1 {
+  margin: 0 0 24px;
+  padding: 14px 0;
+  text-align: center;
+  font-size: 34px;
+  text-transform: uppercase;
+  color: #b0373f;
+  background: #efd8de;
+}
+
+.tho {
+  text-align: center;
+  font-style: italic;
+  font-size: 22px;
+  line-height: 1.9;
+}
+.tho p { margin: 0; }
+
+.mua-xanh { color: #3f5fb5; }
+.mua-do   { color: #b0373f; }
+
+hr {
+  width: 62%;
+  margin: 16px auto;
+  border: 0;
+  border-top: 2px solid #6f8fd0;
+}
+
+@media (max-width: 560px) {
+  .khung { padding: 16px; }
+  .khung h1 { font-size: 26px; }
+  .tho { font-size: 18px; }
+}
