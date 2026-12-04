@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bảng danh sách món ăn</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 30px 15px;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    .khung {
+      max-width: 780px;
+      margin: 0 auto;
+      background-color: #f7efe2;
+      padding: 28px 32px 34px;
+      border-radius: 4px;
+    }
+
+    h1 {
+      margin: 0 0 22px 0;
+      text-align: center;
+      font-size: 26px;
+      color: #e65100;
+    }
+
+    .noi-dung {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+
+    .anh {
+      width: 210px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .anh img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .bang {
+      flex: 1;
+      min-width: 320px;
+      max-width: 460px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #ffffff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    th {
+      background-color: #e65100;
+      color: #ffffff;
+      padding: 9px 10px;
+      font-weight: bold;
+    }
+
+    td {
+      padding: 8px 10px;
+      border-bottom: 1px solid #eadfd0;
+      color: #222222;
+    }
+
+    th:first-child,
+    td:first-child {
+      width: 65px;
+      text-align: center;
+    }
+
+    th:last-child,
+    td:last-child {
+      text-align: left;
+    }
+
+    /* Hàng chẵn (2, 4, 6, 8) có nền kem nhạt, hàng lẻ nền trắng */
+    tbody tr:nth-child(even) td {
+      background-color: #fbf4ea;
+    }
+
+    tbody tr:nth-child(odd) td {
+      background-color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <div class="khung">
+    <h1>Các món ngon Hà Nội</h1>
+
+    <div class="noi-dung">
+      <div class="anh">
+        <img src="images/bat.jpg" alt="Bát">
+      </div>
+
+      <div class="bang">
+        <table>
+          <thead>
+            <tr>
+              <th>STT</th>
+              <th>Tên món ăn</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Bánh cuốn Thanh Trì</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Xôi Hà Nội</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Chả cá Lã Vọng</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Cháo Cốc</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Bánh Gai Ninh Giang</td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td>Bún Thang Hà Nội</td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td>Canh Lằng</td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td>Vịt quay Lạng Sơn</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
