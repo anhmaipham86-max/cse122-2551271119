@@ -1,51 +1,61 @@
-/* Bài CSS - Trang thơ "Bốn mùa" trong khung nền vàng nhạt */
-* { box-sizing: border-box; }
+:root {
+  --nen-khung: #FFFDE7;
+  --vien: #9E9E9E;
+  --do: #D40000;
+  --xanh: #0033CC;
+  --nen-tieu-de: #FFD9E6;
+}
+
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
-  padding: 30px 20px;
-  background: #fff;
-  font-family: Cambria, "Times New Roman", "Noto Serif", serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Cambria, "Times New Roman", serif;
 }
 
-.khung {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 28px 32px 36px;
-  background: #fbfbe3;
-  border: 1px solid #b9b9b0;
-}
-
-.khung h1 {
-  margin: 0 0 24px;
-  padding: 14px 0;
+.khung-tho {
+  width: 640px;
+  max-width: 100%;
+  padding: 24px;
+  background: var(--nen-khung);
+  border: 1px solid var(--vien);
   text-align: center;
-  font-size: 34px;
+}
+
+h1 {
+  padding: 6px 0;
+  margin: 0 0 20px;
+  font-size: 26px;
+  font-weight: bold;
   text-transform: uppercase;
-  color: #b0373f;
-  background: #efd8de;
-}
-
-.tho {
+  color: var(--do);
+  background: var(--nen-tieu-de);
   text-align: center;
-  font-style: italic;
-  font-size: 22px;
-  line-height: 1.9;
 }
-.tho p { margin: 0; }
 
-.mua-xanh { color: #3f5fb5; }
-.mua-do   { color: #b0373f; }
+.kho {
+  margin: 0;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.xanh {
+  color: var(--xanh);
+}
+
+.do {
+  color: var(--do);
+}
 
 hr {
-  width: 62%;
+  width: 55%;
   margin: 16px auto;
   border: 0;
-  border-top: 2px solid #6f8fd0;
-}
-
-@media (max-width: 560px) {
-  .khung { padding: 16px; }
-  .khung h1 { font-size: 26px; }
-  .tho { font-size: 18px; }
+  border-top: 1px solid var(--xanh);
 }
