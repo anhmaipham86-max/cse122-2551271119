@@ -1,0 +1,92 @@
+/* 1. Biến màu */
+:root {
+  --nen-trang: #F0F2F5;
+  --nen-dong-ho: #000000;
+  --nen-the: #FFFFFF;
+  --chu-chao: #C62026;
+}
+
+/* 2. Kiểu chung */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: var(--nen-trang);
+  font-family: "Noto Serif", "Times New Roman", serif;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.khung-bai {
+  width: 100%;
+  max-width: 560px;
+}
+
+/* 3. Khung đồng hồ */
+.dong-ho {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 180px;
+  padding: 24px;
+  background: var(--nen-dong-ho);
+  border-radius: 16px;
+}
+
+.dong-ho img {
+  width: 44px;
+  min-width: 0;
+  height: auto;
+  image-rendering: pixelated;
+}
+
+/* 4. Thẻ lời chào */
+.loi-chao {
+  margin: 48px 32px 0;
+  padding: 20px 12px;
+  background: var(--nen-the);
+  color: var(--chu-chao);
+  border-radius: 16px;
+  text-align: center;
+  font-size: 48px;
+}
+
+/* Dấu hai chấm nhấp nháy mỗi giây */
+.hai-cham {
+  animation: nhap-nhay 1s step-end infinite;
+}
+
+@keyframes nhap-nhay {
+  50% { opacity: 0.2; }
+}
+
+/* 5. Màn hình nhỏ */
+@media (max-width: 480px) {
+  .dong-ho { gap: 4px; padding: 12px; min-height: 120px; }
+  .loi-chao { margin: 24px 0 0; font-size: 32px; }
+}
+
+/* 6. Chế độ tối */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen-trang: #121212;
+    --nen-the: #1E1E1E;
+    --chu-chao: #FF8A80;
+  }
+}
