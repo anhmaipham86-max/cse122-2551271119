@@ -17,7 +17,7 @@ ex12/
 Cách chạy
 Mở tệp index.html bằng trình duyệt bất kỳ (hoặc chạy qua Live Server trong VS Code), nhập ngày/tháng/năm rồi bấm In lịch.
 
-Công nghệ
+##Công nghệ
 HTML5 (form, label, input, cấu trúc phân tầng giao diện)
 
 CSS3 (flexbox, màu sắc, khung nền lặp Nen.gif, đổ bóng, kiểu chữ)
@@ -25,6 +25,6 @@ CSS3 (flexbox, màu sắc, khung nền lặp Nen.gif, đổ bóng, kiểu chữ)
 JavaScript (new Date(), Intl.DateTimeFormat, getHours(), xử lý sự kiện submit và preventDefault())
 
 
-Tác giả
+##Tác giả
 Họ tên: PHAM THI MAI ANH
 Mã sinh viên: 2551271119
