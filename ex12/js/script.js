@@ -17,8 +17,8 @@ function layLoiChao() {
 
 function inLich(ngay, thang, nam) {
   // monthIndex tính từ 0 nên phải trừ 1
-  const date = new Date(nam, thang - 1, ngay);
-  date.setFullYear(nam); // tránh năm 0-99 bị hiểu thành 1900-1999
+  const date = new Date();
+  date.setFullYear(nam, thang - 1, ngay); // đúng cả với năm 0-99
 
   // Ngày không tồn tại (ví dụ 31/02) sẽ bị JS tự cuộn sang tháng sau
   if (
