@@ -16,7 +16,8 @@ Kho bài tập môn CSE122 (HTML, CSS, JavaScript).
 - [ex10](ex10/): Liên hệ với chúng tôi
 - [ex11](ex11/): Thư viện ảnh Việt Nam
 - [ex12](ex12/): Bài 12: Ứng dụng In lịch tờ
- 
+- [ex13](ex13/): đồng hồ số điện tử thời gian thực
+- [ex14](ex14/): trang chuyên đề" 6 kì quan thiên nhiên của việt nam
 ## Cách chạy
  
 Tải repository về, mở thư mục bài cần xem rồi mở `index.html` bằng trình duyệt.
