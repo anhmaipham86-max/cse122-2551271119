@@ -16,13 +16,16 @@ const kiemTra = {
     if (email === '') return 'Email không được để trống';
     if (!email.includes('@')) return 'Email không hợp lệ (thiếu @)';
     const mau = /^[^\s@]+@[^\s@.]+(\.[^\s@.]+)+$/;
-    return mau.test(email) ? '' : 'Email không hợp lệ (sai tên hoặc tên miền)';
+    if (mau.test(email)) return '';
+    const tenMien = email.split('@')[1];
+    return tenMien.includes('.') ? 'Email không hợp lệ (sai định dạng)' : 'Email không hợp lệ (thiếu tên miền)';
   },
   password(giaTri) {
     return giaTri.length < 6 ? 'Mật khẩu phải có ít nhất 6 ký tự' : '';
   },
   confirm(giaTri) {
     if (giaTri === '') return 'Vui lòng nhập lại mật khẩu';
+    if (giaTri.length < 6) return 'Mật khẩu xác nhận phải có ít nhất 6 ký tự';
     return giaTri === oMatKhau.value ? '' : 'Mật khẩu xác nhận không khớp';
   }
 };

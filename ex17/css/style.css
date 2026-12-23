@@ -45,6 +45,7 @@ body {
   background: var(--nen-khung);
   border: 1px solid var(--vien-khung);
   border-radius: 12px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
 }
 
 h1 { font-size: 22px; color: var(--cam); }
