@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng ký tài khoản</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <form class="the-dk" novalidate aria-labelledby="title">
+    <h1 id="title">Đăng ký tài khoản</h1>
+    <p class="mo-ta">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+    <label for="name">Họ và tên</label>
+    <input id="name" type="text" autocomplete="name" aria-describedby="name-message">
+    <div class="tb" id="name-message" aria-live="polite"></div>
+    <label for="email">Email</label>
+    <input id="email" type="email" autocomplete="email" aria-describedby="email-message">
+    <div class="tb" id="email-message" aria-live="polite"></div>
+    <label for="password">Mật khẩu</label>
+    <input id="password" type="password" autocomplete="new-password" aria-describedby="password-message">
+    <div class="tb" id="password-message" aria-live="polite"></div>
+    <label for="confirm">Xác nhận mật khẩu</label>
+    <input id="confirm" type="password" autocomplete="new-password" aria-describedby="confirm-message">
+    <div class="tb" id="confirm-message" aria-live="polite"></div>
+    <button type="submit">Đăng ký</button>
+    <p class="thanh-cong" role="status"></p>
+  </form>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
