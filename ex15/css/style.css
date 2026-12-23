@@ -1,0 +1,82 @@
+:root {
+  --nen-trang: #e5e7eb;
+  --vo: #111827;
+  --man-hinh: #022c22;
+  --chu-man-hinh: #4ade80;
+  --phim-so: #25313f;
+  --phim-phep: #0d6efd;
+  --phim-xoa: #dc2626;
+  --phim-bang: #16a34a;
+  --chu-phim: #ffffff;
+  --vien-focus: #facc15;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root { --nen-trang: #030712; }
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: var(--nen-trang);
+  font-family: system-ui, sans-serif;
+}
+
+.may-tinh {
+  width: 100%;
+  max-width: 320px;
+  padding: 20px;
+  background: var(--vo);
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.man-hinh {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-bottom: 16px;
+  padding: 12px;
+  background: var(--man-hinh);
+  color: var(--chu-man-hinh);
+  border-radius: 8px;
+  font-family: ui-monospace, Consolas, monospace;
+}
+
+.phep-tinh, .ket-qua {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+
+.phep-tinh { min-height: 1.5em; }
+.ket-qua { font-size: 34px; }
+
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 16px 0;
+  border: 0;
+  border-radius: 8px;
+  background: var(--phim-so);
+  color: var(--chu-phim);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+button:hover { filter: brightness(1.2); }
+button:active { transform: scale(0.95); }
+button:focus-visible { outline: 3px solid var(--vien-focus); outline-offset: 2px; }
+
+.phep { background: var(--phim-phep); }
+.xoa { background: var(--phim-xoa); }
+.bang { background: var(--phim-bang); }
+.so-khong { grid-column: span 2; }
