@@ -19,6 +19,8 @@ Kho bài tập môn CSE122 (HTML, CSS, JavaScript).
 - [ex13](ex13): Đồng hồ số điện tử thời gian thực
 - [ex14](ex14): Trang chuyên đề 6 kỳ quan thiên nhiên Việt Nam
 - [ex15](ex15): Máy tính bỏ túi
+- [ex16](ex16): Ứng dụng Quản lý danh sách việc cần làm (To-do List)
+- [ex17](ex17):Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)
 ##Cách chạy
 #Tải repository về, mở thư mục bài cần xem rồi mở index.html bằng trình duyệt.
 
