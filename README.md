@@ -21,6 +21,7 @@ Kho bài tập môn CSE122 (HTML, CSS, JavaScript).
 - [ex15](ex15): Máy tính bỏ túi
 - [ex16](ex16): Ứng dụng Quản lý danh sách việc cần làm (To-do List)
 - [ex17](ex17):Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)
+- [ex18](ex18):Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột
 
 ## Cách chạy
 
