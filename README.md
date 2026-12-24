@@ -23,7 +23,8 @@ Kho bài tập môn CSE122 (HTML, CSS, JavaScript).
 - [ex17](ex17):Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)
 - [ex18](ex18):Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột
 - [ex19](ex19): Trang địa danh “Mũi Né – Huyền bí và quyến rũ”
-
+- [ex20](ex20): Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter
+- [ex21](ex21): Bố cục cổng thông tin 4 vùng với CSS Grid Areas
 ## Cách chạy
 
 Tải repository về, mở thư mục bài cần xem rồi mở `index.html` bằng trình duyệt.
