@@ -26,6 +26,7 @@ Kho bài tập môn CSE122 (HTML, CSS, JavaScript).
 - [ex20](ex20): Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter
 - [ex21](ex21): Bố cục cổng thông tin 4 vùng với CSS Grid Areas
 - [ex22](ex22): Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
+- [ex23](ex23): Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
 ## Cách chạy
 
 Tải repository về, mở thư mục bài cần xem rồi mở `index.html` bằng trình duyệt.
