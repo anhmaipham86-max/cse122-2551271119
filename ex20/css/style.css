@@ -1,0 +1,191 @@
+:root {
+  --color-page: #070c10;
+  --color-frame: #1c2226;
+  --color-active: #0d6efd;
+  --color-border: #3a444c;
+  --color-text: #e8eaed;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--color-page);
+  color: var(--color-text);
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 24px 16px;
+}
+
+.svg-filters {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+.visually-hidden,
+.effect-input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.lab {
+  position: relative;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.photo-frame {
+  background: var(--color-frame);
+  border-radius: 12px;
+  max-width: 420px;
+  margin: 0 auto 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+.photo-frame img {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  margin: 0 auto 16px;
+  transition: filter 0.4s, transform 0.4s;
+}
+
+figcaption {
+  font-size: 1.6rem;
+  font-style: italic;
+  background: linear-gradient(90deg, #b8860b, #ffe9a3, #b8860b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.toolbar label {
+  background: var(--color-frame);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.3s;
+}
+
+.toolbar label:hover {
+  border-color: var(--color-active);
+}
+
+#gray:checked ~ .photo-frame img {
+  filter: grayscale(1);
+}
+
+#xray:checked ~ .photo-frame img {
+  filter: invert(1) grayscale(1);
+}
+
+#invert:checked ~ .photo-frame img {
+  filter: invert(1);
+}
+
+#fliph:checked ~ .photo-frame img {
+  transform: scaleX(-1);
+}
+
+#flipv:checked ~ .photo-frame img {
+  transform: scaleY(-1);
+}
+
+#glow:checked ~ .photo-frame img {
+  filter: drop-shadow(0 0 14px #ffd700);
+}
+
+#shadow:checked ~ .photo-frame img {
+  filter: drop-shadow(8px 8px 8px rgba(0, 0, 0, 0.8));
+}
+
+#bold-shadow:checked ~ .photo-frame img {
+  filter: drop-shadow(8px 8px 0 #000);
+}
+
+#drop-shadow:checked ~ .photo-frame img {
+  filter: drop-shadow(18px 18px 4px rgba(0, 0, 0, 0.6));
+}
+
+#blur:checked ~ .photo-frame img {
+  filter: blur(3px);
+}
+
+#wave:checked ~ .photo-frame img {
+  filter: url(#wave-filter);
+  transform: skewX(6deg);
+}
+
+#mask:checked ~ .photo-frame img {
+  filter: contrast(1.8) brightness(0.85);
+}
+
+#alpha:checked ~ .photo-frame img {
+  filter: opacity(0.4);
+}
+
+#gray:checked ~ .toolbar label[for="gray"],
+#xray:checked ~ .toolbar label[for="xray"],
+#invert:checked ~ .toolbar label[for="invert"],
+#fliph:checked ~ .toolbar label[for="fliph"],
+#flipv:checked ~ .toolbar label[for="flipv"],
+#glow:checked ~ .toolbar label[for="glow"],
+#shadow:checked ~ .toolbar label[for="shadow"],
+#bold-shadow:checked ~ .toolbar label[for="bold-shadow"],
+#drop-shadow:checked ~ .toolbar label[for="drop-shadow"],
+#blur:checked ~ .toolbar label[for="blur"],
+#wave:checked ~ .toolbar label[for="wave"],
+#mask:checked ~ .toolbar label[for="mask"],
+#alpha:checked ~ .toolbar label[for="alpha"] {
+  background: var(--color-active);
+  border-color: var(--color-active);
+  color: #fff;
+}
+
+#gray:focus-visible ~ .toolbar label[for="gray"],
+#xray:focus-visible ~ .toolbar label[for="xray"],
+#invert:focus-visible ~ .toolbar label[for="invert"],
+#fliph:focus-visible ~ .toolbar label[for="fliph"],
+#flipv:focus-visible ~ .toolbar label[for="flipv"],
+#glow:focus-visible ~ .toolbar label[for="glow"],
+#shadow:focus-visible ~ .toolbar label[for="shadow"],
+#bold-shadow:focus-visible ~ .toolbar label[for="bold-shadow"],
+#drop-shadow:focus-visible ~ .toolbar label[for="drop-shadow"],
+#blur:focus-visible ~ .toolbar label[for="blur"],
+#wave:focus-visible ~ .toolbar label[for="wave"],
+#mask:focus-visible ~ .toolbar label[for="mask"],
+#alpha:focus-visible ~ .toolbar label[for="alpha"] {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  .toolbar label {
+    flex: 1 1 28%;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
