@@ -27,6 +27,7 @@ Kho bài tập môn CSE122 (HTML, CSS, JavaScript).
 - [ex21](ex21): Bố cục cổng thông tin 4 vùng với CSS Grid Areas
 - [ex22](ex22): Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
 - [ex23](ex23): Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
+- [ex24](ex24): Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
 ## Cách chạy
 
 Tải repository về, mở thư mục bài cần xem rồi mở `index.html` bằng trình duyệt.
