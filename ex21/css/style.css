@@ -1,0 +1,144 @@
+:root {
+  --color-red: #C62828;
+  --color-dark-red: #8E0000;
+  --color-yellow: #FFE082;
+  --color-white: #FFFFFF;
+  --color-text: #222222;
+  --color-border: #e3e3e3;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--color-white);
+  color: var(--color-text);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.portal {
+  display: grid;
+  grid-template-columns: 200px 1fr 160px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main ads";
+  min-height: 100vh;
+}
+
+.banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 20px;
+  color: var(--color-white);
+  background:
+    linear-gradient(rgba(198, 40, 40, 0.97), rgba(198, 40, 40, 0.97)),
+    url("../images/banner-background.jpg") center / cover;
+}
+
+.banner img {
+  width: 56px;
+  height: 56px;
+}
+
+h1 {
+  font-size: 1.3rem;
+}
+
+.side-menu {
+  grid-area: menu;
+  background: linear-gradient(var(--color-red), var(--color-dark-red));
+}
+
+.side-menu a {
+  display: block;
+  padding: 12px 16px;
+  color: var(--color-white);
+  font-size: 0.85rem;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.side-menu a:hover,
+.side-menu a:focus-visible {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.main-content {
+  grid-area: main;
+  padding: 16px 20px;
+}
+
+h2 {
+  color: var(--color-red);
+  font-size: 1.3rem;
+  margin-bottom: 14px;
+}
+
+.sub-menu {
+  background: var(--color-yellow);
+  border-radius: 4px;
+  padding: 10px 14px;
+  margin-bottom: 18px;
+}
+
+.sub-menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  padding-left: 16px;
+}
+
+.sub-menu a {
+  color: var(--color-text);
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.sub-menu a:hover {
+  text-decoration: underline;
+}
+
+.content-box {
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  padding: 24px 16px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.welcome {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.ads {
+  grid-area: ads;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 10px;
+}
+
+.ads img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 700px) {
+  .portal {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "ads";
+  }
+}
