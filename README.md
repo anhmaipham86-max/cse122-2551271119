@@ -28,6 +28,8 @@ Kho bài tập môn CSE122 (HTML, CSS, JavaScript).
 - [ex22](ex22): Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
 - [ex23](ex23): Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
 - [ex24](ex24): Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
+- [ex25](ex25): Trang du lịch với Navbar & Grid
+- [ex26](ex26):Bài 26: Form đăng ký CLB Lập trình Web với Bootstrap
 ## Cách chạy
 
 Tải repository về, mở thư mục bài cần xem rồi mở `index.html` bằng trình duyệt.
