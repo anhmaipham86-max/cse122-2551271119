@@ -1,0 +1,12 @@
+/* ===== Bài 29: Bổ sung nhỏ cho Bootstrap ===== */
+
+/* Bảng đủ rộng để cuộn ngang trên điện thoại thay vì bóp chữ */
+.table {
+    min-width: 640px;
+}
+
+.table th,
+.table td {
+    padding: 0.85rem 1rem;
+    white-space: nowrap;
+}
