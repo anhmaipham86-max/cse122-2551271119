@@ -47,7 +47,6 @@ ex27/
 
 ## Author / Contact
 
-- Họ tên: Nguyễn Tuấn Long
-- MSSV: 2551271178
+- Họ tên: Phạm Thị Mai Anh
+- MSSV: 2551271119
 - Môn học: CSE122
-- GitHub: [bonohope](https://github.com/bonohope)
