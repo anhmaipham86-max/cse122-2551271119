@@ -1,0 +1,26 @@
+/* ===== Bài 30: Bổ sung nhỏ cho Bootstrap ===== */
+
+.nen-noi-dung {
+    background: #e9ecef;
+}
+
+/* Sidebar rộng 230px từ màn hình md trở lên */
+@media (min-width: 768px) {
+    .sidebar {
+        width: 230px;
+    }
+}
+
+.sidebar .nav-link:not(.active):hover,
+.sidebar .nav-link:not(.active):focus-visible {
+    color: #FFFFFF !important;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* Điện thoại: menu xếp ngang cho gọn */
+@media (max-width: 767.98px) {
+    .sidebar .nav {
+        flex-direction: row !important;
+        flex-wrap: wrap;
+    }
+}
