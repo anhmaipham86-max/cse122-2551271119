@@ -1,0 +1,31 @@
+/* ===== Bài 28: Bổ sung nhỏ cho Bootstrap ===== */
+
+/* Ảnh slide cao cố định 340px, cắt vừa khung */
+.anh-slide {
+    height: 340px;
+    object-fit: cover;
+}
+
+/* Chú thích chữ trắng trên nền tối mờ cho dễ đọc */
+.chu-thich {
+    left: 50%;
+    right: auto;
+    bottom: 2.5rem;
+    transform: translateX(-50%);
+    padding: 0.6rem 1.4rem;
+    border-radius: 0.5rem;
+    background: rgba(0, 0, 0, 0.45);
+    color: #FFFFFF;
+}
+
+@media (max-width: 576px) {
+    .anh-slide {
+        height: 220px;
+    }
+
+    .chu-thich {
+        bottom: 1.8rem;
+        padding: 0.4rem 0.9rem;
+        white-space: nowrap;
+    }
+}
