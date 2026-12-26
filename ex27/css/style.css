@@ -1,0 +1,14 @@
+/* ===== Bài 27: Bổ sung nhỏ cho Bootstrap ===== */
+
+/* Ảnh thẻ cao cố định 180px, cắt vừa khung */
+.anh-the {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Ảnh trong modal không quá cao */
+.anh-modal {
+    width: 100%;
+    max-height: 260px;
+    object-fit: cover;
+}
